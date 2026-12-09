@@ -43,7 +43,7 @@ export default function HomePage() {
         <section className="repo-section">
           <h3>Try Rocket Linux</h3>
           <p>Discover Rocket Linux, a very fast GNU/Linux distro based on Debian with a polished GNOME desktop.</p>
-          <a href="/#/rocket-linux" className="btn-download">Explore Rocket Linux</a>
+          <a href="/rocket-linux" className="btn-download">Explore Rocket Linux</a>
         </section>
 
         <section className="legal-links">
